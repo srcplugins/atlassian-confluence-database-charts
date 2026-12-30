@@ -27,11 +27,26 @@ const deploy = prerequisite('Deploy to development', [
   '--non-interactive',
 ]);
 const install = prerequisite('Install or upgrade on the primary site', forgeTest('install'));
+// The kept fixture databases the journeys read: made on a new site, only checked once there.
+const databases = step(
+  'Prepared fixture databases',
+  ['node', 'tests/hosted/prepare-databases.mjs'],
+  {},
+  { prerequisite: true },
+);
 const journeys = step('Feature journeys', forgeTest('lane', 'features'));
+// The full suite adds DC-09, the kept database past Confluence's 1 MB limit.
+const fullJourneys = step(
+  'Feature journeys and the large database',
+  forgeTest('lane', 'features'),
+  {
+    DATABASE_CHARTS_LARGE: '1',
+  },
+);
 
 export const suites = {
-  features: [doctor, deploy, install, journeys],
-  full: [doctor, deploy, install, journeys],
+  features: [doctor, deploy, install, databases, journeys],
+  full: [doctor, deploy, install, databases, fullJourneys],
   // Publish deploys its tagged build to development itself, then runs this.
-  release: [doctor, install, journeys],
+  release: [doctor, install, databases, journeys],
 };

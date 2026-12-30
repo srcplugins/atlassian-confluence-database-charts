@@ -1,0 +1,301 @@
+Name,Status,Team,Points,Due,Billable
+Item 1,In progress,Beta,7,2026-01-02,true
+Item 2,Done,Gamma,1,2026-01-03,false
+Item 3,Blocked,Alpha,8,2026-01-04,true
+Item 4,Open,Beta,2,2026-01-05,false
+Item 5,In progress,Gamma,9,2026-01-06,true
+Item 6,Done,Alpha,3,2026-01-07,false
+Item 7,Blocked,Beta,10,2026-01-08,true
+Item 8,Open,Gamma,4,2026-01-09,false
+Item 9,In progress,Alpha,11,2026-01-10,true
+Item 10,Done,Beta,5,2026-01-11,false
+Item 11,Blocked,Gamma,12,2026-01-12,true
+Item 12,Open,Alpha,6,2026-01-13,false
+Item 13,In progress,Beta,0,2026-01-14,true
+Item 14,Done,Gamma,7,2026-01-15,false
+Item 15,Blocked,Alpha,1,2026-01-16,true
+Item 16,Open,Beta,8,2026-01-17,false
+Item 17,In progress,Gamma,2,2026-01-18,true
+Item 18,Done,Alpha,9,2026-01-19,false
+Item 19,Blocked,Beta,3,2026-01-20,true
+Item 20,Open,Gamma,10,2026-01-21,false
+Item 21,In progress,Alpha,4,2026-01-22,true
+Item 22,Done,Beta,11,2026-01-23,false
+Item 23,Blocked,Gamma,5,2026-01-24,true
+Item 24,Open,Alpha,12,2026-01-25,false
+Item 25,In progress,Beta,6,2026-01-26,true
+Item 26,Done,Gamma,0,2026-01-27,false
+Item 27,Blocked,Alpha,7,2026-01-28,true
+Item 28,Open,Beta,1,2026-01-29,false
+Item 29,In progress,Gamma,8,2026-01-30,true
+Item 30,Done,Alpha,2,2026-01-31,false
+Item 31,Blocked,Beta,9,2026-02-01,true
+Item 32,Open,Gamma,3,2026-02-02,false
+Item 33,In progress,Alpha,10,2026-02-03,true
+Item 34,Done,Beta,4,2026-02-04,false
+Item 35,Blocked,Gamma,11,2026-02-05,true
+Item 36,Open,Alpha,5,2026-02-06,false
+Item 37,In progress,Beta,12,2026-02-07,true
+Item 38,Done,Gamma,6,2026-02-08,false
+Item 39,Blocked,Alpha,0,2026-02-09,true
+Item 40,Open,Beta,7,2026-02-10,false
+Item 41,In progress,Gamma,1,2026-02-11,true
+Item 42,Done,Alpha,8,2026-02-12,false
+Item 43,Blocked,Beta,2,2026-02-13,true
+Item 44,Open,Gamma,9,2026-02-14,false
+Item 45,In progress,Alpha,3,2026-02-15,true
+Item 46,Done,Beta,10,2026-02-16,false
+Item 47,Blocked,Gamma,4,2026-02-17,true
+Item 48,Open,Alpha,11,2026-02-18,false
+Item 49,In progress,Beta,5,2026-02-19,true
+Item 50,Done,Gamma,12,2026-02-20,false
+Item 51,Blocked,Alpha,6,2026-02-21,true
+Item 52,Open,Beta,0,2026-02-22,false
+Item 53,In progress,Gamma,7,2026-02-23,true
+Item 54,Done,Alpha,1,2026-02-24,false
+Item 55,Blocked,Beta,8,2026-02-25,true
+Item 56,Open,Gamma,2,2026-02-26,false
+Item 57,In progress,Alpha,9,2026-02-27,true
+Item 58,Done,Beta,3,2026-02-28,false
+Item 59,Blocked,Gamma,10,2026-03-01,true
+Item 60,Open,Alpha,4,2026-03-02,false
+Item 61,In progress,Beta,11,2026-03-03,true
+Item 62,Done,Gamma,5,2026-03-04,false
+Item 63,Blocked,Alpha,12,2026-03-05,true
+Item 64,Open,Beta,6,2026-03-06,false
+Item 65,In progress,Gamma,0,2026-03-07,true
+Item 66,Done,Alpha,7,2026-03-08,false
+Item 67,Blocked,Beta,1,2026-03-09,true
+Item 68,Open,Gamma,8,2026-03-10,false
+Item 69,In progress,Alpha,2,2026-03-11,true
+Item 70,Done,Beta,9,2026-03-12,false
+Item 71,Blocked,Gamma,3,2026-03-13,true
+Item 72,Open,Alpha,10,2026-03-14,false
+Item 73,In progress,Beta,4,2026-03-15,true
+Item 74,Done,Gamma,11,2026-03-16,false
+Item 75,Blocked,Alpha,5,2026-03-17,true
+Item 76,Open,Beta,12,2026-03-18,false
+Item 77,In progress,Gamma,6,2026-03-19,true
+Item 78,Done,Alpha,0,2026-03-20,false
+Item 79,Blocked,Beta,7,2026-03-21,true
+Item 80,Open,Gamma,1,2026-03-22,false
+Item 81,In progress,Alpha,8,2026-03-23,true
+Item 82,Done,Beta,2,2026-03-24,false
+Item 83,Blocked,Gamma,9,2026-03-25,true
+Item 84,Open,Alpha,3,2026-03-26,false
+Item 85,In progress,Beta,10,2026-03-27,true
+Item 86,Done,Gamma,4,2026-03-28,false
+Item 87,Blocked,Alpha,11,2026-03-29,true
+Item 88,Open,Beta,5,2026-03-30,false
+Item 89,In progress,Gamma,12,2026-03-31,true
+Item 90,Done,Alpha,6,2026-04-01,false
+Item 91,Blocked,Beta,0,2026-04-02,true
+Item 92,Open,Gamma,7,2026-04-03,false
+Item 93,In progress,Alpha,1,2026-04-04,true
+Item 94,Done,Beta,8,2026-04-05,false
+Item 95,Blocked,Gamma,2,2026-04-06,true
+Item 96,Open,Alpha,9,2026-04-07,false
+Item 97,In progress,Beta,3,2026-04-08,true
+Item 98,Done,Gamma,10,2026-04-09,false
+Item 99,Blocked,Alpha,4,2026-04-10,true
+Item 100,Open,Beta,11,2026-04-11,false
+Item 101,In progress,Gamma,5,2026-04-12,true
+Item 102,Done,Alpha,12,2026-04-13,false
+Item 103,Blocked,Beta,6,2026-04-14,true
+Item 104,Open,Gamma,0,2026-04-15,false
+Item 105,In progress,Alpha,7,2026-04-16,true
+Item 106,Done,Beta,1,2026-04-17,false
+Item 107,Blocked,Gamma,8,2026-04-18,true
+Item 108,Open,Alpha,2,2026-04-19,false
+Item 109,In progress,Beta,9,2026-04-20,true
+Item 110,Done,Gamma,3,2026-04-21,false
+Item 111,Blocked,Alpha,10,2026-04-22,true
+Item 112,Open,Beta,4,2026-04-23,false
+Item 113,In progress,Gamma,11,2026-04-24,true
+Item 114,Done,Alpha,5,2026-04-25,false
+Item 115,Blocked,Beta,12,2026-04-26,true
+Item 116,Open,Gamma,6,2026-04-27,false
+Item 117,In progress,Alpha,0,2026-04-28,true
+Item 118,Done,Beta,7,2026-04-29,false
+Item 119,Blocked,Gamma,1,2026-04-30,true
+Item 120,Open,Alpha,8,2026-05-01,false
+Item 121,In progress,Beta,2,2026-05-02,true
+Item 122,Done,Gamma,9,2026-05-03,false
+Item 123,Blocked,Alpha,3,2026-05-04,true
+Item 124,Open,Beta,10,2026-05-05,false
+Item 125,In progress,Gamma,4,2026-05-06,true
+Item 126,Done,Alpha,11,2026-05-07,false
+Item 127,Blocked,Beta,5,2026-05-08,true
+Item 128,Open,Gamma,12,2026-05-09,false
+Item 129,In progress,Alpha,6,2026-05-10,true
+Item 130,Done,Beta,0,2026-05-11,false
+Item 131,Blocked,Gamma,7,2026-05-12,true
+Item 132,Open,Alpha,1,2026-05-13,false
+Item 133,In progress,Beta,8,2026-05-14,true
+Item 134,Done,Gamma,2,2026-05-15,false
+Item 135,Blocked,Alpha,9,2026-05-16,true
+Item 136,Open,Beta,3,2026-05-17,false
+Item 137,In progress,Gamma,10,2026-05-18,true
+Item 138,Done,Alpha,4,2026-05-19,false
+Item 139,Blocked,Beta,11,2026-05-20,true
+Item 140,Open,Gamma,5,2026-05-21,false
+Item 141,In progress,Alpha,12,2026-05-22,true
+Item 142,Done,Beta,6,2026-05-23,false
+Item 143,Blocked,Gamma,0,2026-05-24,true
+Item 144,Open,Alpha,7,2026-05-25,false
+Item 145,In progress,Beta,1,2026-05-26,true
+Item 146,Done,Gamma,8,2026-05-27,false
+Item 147,Blocked,Alpha,2,2026-05-28,true
+Item 148,Open,Beta,9,2026-05-29,false
+Item 149,In progress,Gamma,3,2026-05-30,true
+Item 150,Done,Alpha,10,2026-05-31,false
+Item 151,Blocked,Beta,4,2026-06-01,true
+Item 152,Open,Gamma,11,2026-06-02,false
+Item 153,In progress,Alpha,5,2026-06-03,true
+Item 154,Done,Beta,12,2026-06-04,false
+Item 155,Blocked,Gamma,6,2026-06-05,true
+Item 156,Open,Alpha,0,2026-06-06,false
+Item 157,In progress,Beta,7,2026-06-07,true
+Item 158,Done,Gamma,1,2026-06-08,false
+Item 159,Blocked,Alpha,8,2026-06-09,true
+Item 160,Open,Beta,2,2026-06-10,false
+Item 161,In progress,Gamma,9,2026-06-11,true
+Item 162,Done,Alpha,3,2026-06-12,false
+Item 163,Blocked,Beta,10,2026-06-13,true
+Item 164,Open,Gamma,4,2026-06-14,false
+Item 165,In progress,Alpha,11,2026-06-15,true
+Item 166,Done,Beta,5,2026-06-16,false
+Item 167,Blocked,Gamma,12,2026-06-17,true
+Item 168,Open,Alpha,6,2026-06-18,false
+Item 169,In progress,Beta,0,2026-06-19,true
+Item 170,Done,Gamma,7,2026-06-20,false
+Item 171,Blocked,Alpha,1,2026-06-21,true
+Item 172,Open,Beta,8,2026-06-22,false
+Item 173,In progress,Gamma,2,2026-06-23,true
+Item 174,Done,Alpha,9,2026-06-24,false
+Item 175,Blocked,Beta,3,2026-06-25,true
+Item 176,Open,Gamma,10,2026-06-26,false
+Item 177,In progress,Alpha,4,2026-06-27,true
+Item 178,Done,Beta,11,2026-06-28,false
+Item 179,Blocked,Gamma,5,2026-06-29,true
+Item 180,Open,Alpha,12,2026-06-30,false
+Item 181,In progress,Beta,6,2026-07-01,true
+Item 182,Done,Gamma,0,2026-07-02,false
+Item 183,Blocked,Alpha,7,2026-07-03,true
+Item 184,Open,Beta,1,2026-07-04,false
+Item 185,In progress,Gamma,8,2026-07-05,true
+Item 186,Done,Alpha,2,2026-07-06,false
+Item 187,Blocked,Beta,9,2026-07-07,true
+Item 188,Open,Gamma,3,2026-07-08,false
+Item 189,In progress,Alpha,10,2026-07-09,true
+Item 190,Done,Beta,4,2026-07-10,false
+Item 191,Blocked,Gamma,11,2026-07-11,true
+Item 192,Open,Alpha,5,2026-07-12,false
+Item 193,In progress,Beta,12,2026-07-13,true
+Item 194,Done,Gamma,6,2026-07-14,false
+Item 195,Blocked,Alpha,0,2026-07-15,true
+Item 196,Open,Beta,7,2026-07-16,false
+Item 197,In progress,Gamma,1,2026-07-17,true
+Item 198,Done,Alpha,8,2026-07-18,false
+Item 199,Blocked,Beta,2,2026-07-19,true
+Item 200,Open,Gamma,9,2026-07-20,false
+Item 201,In progress,Alpha,3,2026-07-21,true
+Item 202,Done,Beta,10,2026-07-22,false
+Item 203,Blocked,Gamma,4,2026-07-23,true
+Item 204,Open,Alpha,11,2026-07-24,false
+Item 205,In progress,Beta,5,2026-07-25,true
+Item 206,Done,Gamma,12,2026-07-26,false
+Item 207,Blocked,Alpha,6,2026-07-27,true
+Item 208,Open,Beta,0,2026-07-28,false
+Item 209,In progress,Gamma,7,2026-07-29,true
+Item 210,Done,Alpha,1,2026-07-30,false
+Item 211,Blocked,Beta,8,2026-07-31,true
+Item 212,Open,Gamma,2,2026-08-01,false
+Item 213,In progress,Alpha,9,2026-08-02,true
+Item 214,Done,Beta,3,2026-08-03,false
+Item 215,Blocked,Gamma,10,2026-08-04,true
+Item 216,Open,Alpha,4,2026-08-05,false
+Item 217,In progress,Beta,11,2026-08-06,true
+Item 218,Done,Gamma,5,2026-08-07,false
+Item 219,Blocked,Alpha,12,2026-08-08,true
+Item 220,Open,Beta,6,2026-08-09,false
+Item 221,In progress,Gamma,0,2026-08-10,true
+Item 222,Done,Alpha,7,2026-08-11,false
+Item 223,Blocked,Beta,1,2026-08-12,true
+Item 224,Open,Gamma,8,2026-08-13,false
+Item 225,In progress,Alpha,2,2026-08-14,true
+Item 226,Done,Beta,9,2026-08-15,false
+Item 227,Blocked,Gamma,3,2026-08-16,true
+Item 228,Open,Alpha,10,2026-08-17,false
+Item 229,In progress,Beta,4,2026-08-18,true
+Item 230,Done,Gamma,11,2026-08-19,false
+Item 231,Blocked,Alpha,5,2026-08-20,true
+Item 232,Open,Beta,12,2026-08-21,false
+Item 233,In progress,Gamma,6,2026-08-22,true
+Item 234,Done,Alpha,0,2026-08-23,false
+Item 235,Blocked,Beta,7,2026-08-24,true
+Item 236,Open,Gamma,1,2026-08-25,false
+Item 237,In progress,Alpha,8,2026-08-26,true
+Item 238,Done,Beta,2,2026-08-27,false
+Item 239,Blocked,Gamma,9,2026-08-28,true
+Item 240,Open,Alpha,3,2026-08-29,false
+Item 241,In progress,Beta,10,2026-08-30,true
+Item 242,Done,Gamma,4,2026-08-31,false
+Item 243,Blocked,Alpha,11,2026-09-01,true
+Item 244,Open,Beta,5,2026-09-02,false
+Item 245,In progress,Gamma,12,2026-09-03,true
+Item 246,Done,Alpha,6,2026-09-04,false
+Item 247,Blocked,Beta,0,2026-09-05,true
+Item 248,Open,Gamma,7,2026-09-06,false
+Item 249,In progress,Alpha,1,2026-09-07,true
+Item 250,Done,Beta,8,2026-09-08,false
+Item 251,Blocked,Gamma,2,2026-09-09,true
+Item 252,Open,Alpha,9,2026-09-10,false
+Item 253,In progress,Beta,3,2026-09-11,true
+Item 254,Done,Gamma,10,2026-09-12,false
+Item 255,Blocked,Alpha,4,2026-09-13,true
+Item 256,Open,Beta,11,2026-09-14,false
+Item 257,In progress,Gamma,5,2026-09-15,true
+Item 258,Done,Alpha,12,2026-09-16,false
+Item 259,Blocked,Beta,6,2026-09-17,true
+Item 260,Open,Gamma,0,2026-09-18,false
+Item 261,In progress,Alpha,7,2026-09-19,true
+Item 262,Done,Beta,1,2026-09-20,false
+Item 263,Blocked,Gamma,8,2026-09-21,true
+Item 264,Open,Alpha,2,2026-09-22,false
+Item 265,In progress,Beta,9,2026-09-23,true
+Item 266,Done,Gamma,3,2026-09-24,false
+Item 267,Blocked,Alpha,10,2026-09-25,true
+Item 268,Open,Beta,4,2026-09-26,false
+Item 269,In progress,Gamma,11,2026-09-27,true
+Item 270,Done,Alpha,5,2026-09-28,false
+Item 271,Blocked,Beta,12,2026-09-29,true
+Item 272,Open,Gamma,6,2026-09-30,false
+Item 273,In progress,Alpha,0,2026-10-01,true
+Item 274,Done,Beta,7,2026-10-02,false
+Item 275,Blocked,Gamma,1,2026-10-03,true
+Item 276,Open,Alpha,8,2026-10-04,false
+Item 277,In progress,Beta,2,2026-10-05,true
+Item 278,Done,Gamma,9,2026-10-06,false
+Item 279,Blocked,Alpha,3,2026-10-07,true
+Item 280,Open,Beta,10,2026-10-08,false
+Item 281,In progress,Gamma,4,2026-10-09,true
+Item 282,Done,Alpha,11,2026-10-10,false
+Item 283,Blocked,Beta,5,2026-10-11,true
+Item 284,Open,Gamma,12,2026-10-12,false
+Item 285,In progress,Alpha,6,2026-10-13,true
+Item 286,Done,Beta,0,2026-10-14,false
+Item 287,Blocked,Gamma,7,2026-10-15,true
+Item 288,Open,Alpha,1,2026-10-16,false
+Item 289,In progress,Beta,8,2026-10-17,true
+Item 290,Done,Gamma,2,2026-10-18,false
+Item 291,Blocked,Alpha,9,2026-10-19,true
+Item 292,Open,Beta,3,2026-10-20,false
+Item 293,In progress,Gamma,10,2026-10-21,true
+Item 294,Done,Alpha,4,2026-10-22,false
+Item 295,Blocked,Beta,11,2026-10-23,true
+Item 296,Open,Gamma,5,2026-10-24,false
+Item 297,In progress,Alpha,12,2026-10-25,true
+Item 298,Done,Beta,6,2026-10-26,false
+Item 299,Blocked,Gamma,0,2026-10-27,true
+Item 300,Open,Alpha,7,2026-10-28,false

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "features": [
+    {
+      "id": "DC-01",
+      "behavior": "A count grouped by a select field reads every entry of the database, over more than one page, and shows each option in the field's own order with a total row",
+      "suite": "tests/hosted/database-charts.features.spec.mjs",
+      "fixture": "The kept fixture database 'srcplugins acceptance dbc: PoC 300' (300 entries imported from tests/hosted/fixtures/entries.csv) in the marked fixture space; a journaled administrator page holding the macro, grouped by Status, count, table",
+      "assertion": "As the administrator, the table is exactly the Status options in the field's order with the CSV's counts (75 each), then All entries 300; '300 entries'; no partial note",
+      "cleanup": "journal-verified",
+      "lowerLevelTests": ["tests/boundary.test.mjs", "tests/chart.test.mjs", "tests/macro.test.mjs"]
+    },
+    {
+      "id": "DC-02",
+      "behavior": "A sum of a number field, grouped by a select field and filtered on a checkbox, is read as the viewer: the member sees it with the editor's title",
+      "suite": "tests/hosted/database-charts.features.spec.mjs",
+      "fixture": "The DC-01 database; a journaled page holding the macro: Team, sum of Points, Billable is Yes, title 'Billable points'",
+      "assertion": "As the member, the table is exactly each Team option with the CSV's sum of Points over billable rows, then All entries with their total; the totals line names the CSV's billable count and total",
+      "cleanup": "journal-verified",
+      "lowerLevelTests": ["tests/boundary.test.mjs", "tests/chart.test.mjs", "tests/macro.test.mjs"]
+    },
+    {
+      "id": "DC-03",
+      "behavior": "Bar and pie displays draw a chart of the groups and write each group's value under it",
+      "suite": "tests/hosted/database-charts.features.spec.mjs",
+      "fixture": "The DC-01 database; two journaled pages holding the macro grouped by Team, count, filtered on Status Done, one bar and one pie",
+      "assertion": "Each draws an SVG chart titled 'Entries by Team', with the CSV's count of Done rows as its entries; under it, each team's count of Done rows from the CSV as 'Team: count' joined by ' · ', in the field's order, and no table",
+      "cleanup": "journal-verified",
+      "lowerLevelTests": ["tests/macro.test.mjs"]
+    },
+    {
+      "id": "DC-04",
+      "behavior": "A database the viewer can't read shows the unavailable message and nothing about the database, while the one person it is open to sees its chart on the same page",
+      "suite": "tests/hosted/database-charts.features.spec.mjs",
+      "fixture": "The kept fixture database 'srcplugins acceptance dbc: restricted' (3 entries from tests/hosted/fixtures/restricted.csv, view-restricted to the administrator; made and checked by tests/hosted/prepare-databases.mjs); a journaled page holding the macro on it, grouped by Status, count, table",
+      "assertion": "As the administrator (the positive control), the table is the CSV's Status counts, largest first, then All entries 3, under the database's title; as the member, the same page shows exactly the unavailable message, no table, and the database's title nowhere",
+      "cleanup": "journal-verified",
+      "lowerLevelTests": ["tests/boundary.test.mjs", "tests/macro.test.mjs"]
+    },
+    {
+      "id": "DC-05",
+      "behavior": "A macro with no settings asks the editor to choose a database",
+      "suite": "tests/hosted/database-charts.features.spec.mjs",
+      "fixture": "A journaled page holding the macro without settings",
+      "assertion": "The macro shows exactly 'Edit the macro and choose a database.'",
+      "cleanup": "journal-verified",
+      "lowerLevelTests": ["tests/boundary.test.mjs", "tests/macro.test.mjs"]
+    },
+    {
+      "id": "DC-06",
+      "behavior": "The editor opens the macro's settings dialog, which reloads the saved database's fields as the editor and keeps the saved choices, title included; the link and title fields keep every key typed fast on a slow page; changing the group field and title and adding a checkbox filter is saved in the page and the published page shows the new chart",
+      "suite": "tests/hosted/database-charts.features.spec.mjs",
+      "fixture": "The DC-01 database; a journaled administrator page holding the macro grouped by Status with a title, opened in the editor",
+      "assertion": "The dialog names the database, and its fields hold the saved ID and title; the database's link and a new title, each typed once with a 40 ms key delay and the page's CPU slowed 30 times, leave the whole text and the focus in their field; after Group by Team and the filter Billable is Yes, the stored guestParams hold exactly those IDs, the typed title and the filter array; the published chart's heading is the typed title, and its table is each Team option with the CSV's count of billable rows, then All entries",
+      "cleanup": "journal-verified",
+      "lowerLevelTests": ["tests/config.test.mjs"]
+    },
+    {
+      "id": "DC-07",
+      "behavior": "The experimental databases API answers in the shapes the chart reads: field types and IDs, select options, cell values by type, a real date field, unset cells, the next-page link and filtering by option",
+      "suite": "tests/hosted/database-charts.features.spec.mjs",
+      "fixture": "The kept shared, dates and private fixture databases, read directly as the administrator (no app, no writes)",
+      "assertion": "Field names and types equal the CSV import's; every ID matches the pattern the resolver accepts; each cell's type equals its field's and its value has the documented shape; the next link stays in the entries collection with a cursor; a Done filter returns exactly the CSV's Done rows; in the dates database every cell equals dates.csv, a date as YYYY-MM-DD and blank date, number and select cells as null, a blank checkbox as false; the private database's 5 never-set rows are null in every cell, text included",
+      "cleanup": "none (read-only)",
+      "lowerLevelTests": ["tests/boundary.test.mjs", "tests/chart.test.mjs"]
+    },
+    {
+      "id": "DC-08",
+      "behavior": "A real date field groups by month in date order with unset dates last as (empty); a checkbox filter No takes in unset checkboxes; an unset select is (empty) and an unset number adds nothing to a sum",
+      "suite": "tests/hosted/database-charts.features.spec.mjs",
+      "fixture": "The kept fixture database 'srcplugins acceptance dbc: dates' (40 entries from tests/hosted/fixtures/dates.csv, Due a date field, blank cells in every field but Name; made and checked by tests/hosted/prepare-databases.mjs); two journaled pages holding the macro: Due, count; Team, sum of Points, Billable is No",
+      "assertion": "As the administrator, the first table is each month of the CSV's dates in order with its count, then (empty) with the blank dates, then All entries 40; the second is each Team option, then (empty), with the CSV's sums of Points over rows not billable, and the totals line names their count and total",
+      "cleanup": "journal-verified",
+      "lowerLevelTests": ["tests/chart.test.mjs"]
+    },
+    {
+      "id": "DC-09",
+      "behavior": "A database past Confluence's 1 MB content limit is refused by Confluence (413 DATABASE_TOO_LARGE), and the chart says it is too large instead of showing a partial or empty chart",
+      "suite": "tests/hosted/database-charts.features.spec.mjs",
+      "fixture": "The kept fixture database 'srcplugins acceptance dbc: large' (5,100 entries imported from tests/hosted/fixtures/large.csv, about 1.7 MB as Confluence measures it); a journaled page holding the macro, saved by ID. Runs in the full suite only (DATABASE_CHARTS_LARGE)",
+      "assertion": "Confluence answers 413 DATABASE_TOO_LARGE to the administrator's entries read; as the administrator the macro shows 'This database is too large for Confluence to return its entries.', no rows and no partial note",
+      "cleanup": "journal-verified",
+      "lowerLevelTests": ["tests/boundary.test.mjs"]
+    },
+    {
+      "id": "DC-10",
+      "behavior": "The editor finds a database by name in the settings dialog: the search is the editor's, so the member's matches leave out the databases only the administrator can read; the search field keeps every key typed fast on a slow page; choosing one loads its fields and the page stores its ID",
+      "suite": "tests/hosted/database-charts.features.spec.mjs",
+      "fixture": "The kept fixture databases 'srcplugins acceptance dbc: …' (shared, dates, restricted, PoC private, large) in the marked fixture space; two journaled host pages holding the macro on the shared database, one edited by the administrator and one by the member",
+      "assertion": "Each search, typed once with a 40 ms key delay and the page's CPU slowed 30 times, leaves the whole text and the focus in the field; the administrator's search for 'acceptance dbc' lists every kept database, the restricted and private ones included (the positive control); the member's lists shared and dates as 'Name (srcplugins E2E database-charts)' and neither restricted nor private; 'dates dbc' (words out of order) lists dates; choosing dates puts its ID in the link field, names it, leaves the search text, and the published page stores its ID with a group-by field of that database",
+      "cleanup": "journal-verified",
+      "lowerLevelTests": [
+        "tests/boundary.test.mjs",
+        "tests/config.test.mjs",
+        "tests/wiring.test.mjs"
+      ]
+    }
+  ]
+}

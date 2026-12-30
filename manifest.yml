@@ -1,23 +1,34 @@
 modules:
-  confluence:spaceSettings:
-    - key: database-charts
-      resource: main
+  macro:
+    - key: database-chart
+      resource: macro
       render: native
       resolver:
         function: resolver
-      title: Database Charts for Confluence
-      route: database-charts
+      title: Database chart
+      description: Counts or sums a Confluence database's entries by a field, as a table, bar chart or pie chart.
+      layout: block
+      category: data-and-charts
+      config:
+        resource: config
+        render: native
+        title: Database chart
+        viewportSize: large
+        openOnInsert: true
   function:
     - key: resolver
       handler: index.handler
 resources:
-  - key: main
-    path: src/app.tsx
+  - key: macro
+    path: src/macro.tsx
+  - key: config
+    path: src/config.tsx
 permissions:
   scopes:
-    - read:space:confluence
+    - read:database:confluence
+    - search:confluence
 app:
-  id: ari:cloud:ecosystem::app/00000000-0000-0000-0000-000000000000
+  id: ari:cloud:ecosystem::app/974902b5-998e-4d7a-87ed-2cc259cbfc6c
   runtime:
     name: nodejs24.x
     memoryMB: 256
